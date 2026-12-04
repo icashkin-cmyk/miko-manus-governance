@@ -14,7 +14,7 @@
 | AC-02 | PASS | R-002, R-003, R-009, R-013, R-015, R-016, R-022 | independent review |
 | AC-03 | PASS | revision-record.jsonl (574 rows), revision-record.md, v9-to-repaired.diff | independent mapping check |
 | AC-04 | PASS | R-007–R-023, raw stdout/stderr, test-records.json/md | independent reproducibility |
-| AC-05 | NOT_RUN | remote push/readback not yet executed | push/readback |
+| AC-05 | PASS | R-024, remote-push.*, remote-readback.txt | independent remote readback |
 | AC-06 | PASS | R-002, R-008, repaired header | independent prohibition check |
 | AC-07 | PASS | prior independent-audit-v9.md, R-025 | independent counterexample search |
 

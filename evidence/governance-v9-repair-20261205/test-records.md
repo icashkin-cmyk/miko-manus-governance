@@ -26,3 +26,4 @@
 | R-022 | R-022 | AC-01–AC-07 | 2026-12-05T04:28:37+08:00 | 2026-12-05T04:28:37+08:00 | 0 | PASS | `/private/tmp/miko-manus-governance-v9/evidence/governance-v9-repair-20261205/R-022.stdout` + stderr | NONE |
 | R-023 | R-023 | AC-01–AC-07 | 2026-12-05T04:28:37+08:00 | 2026-12-05T04:28:37+08:00 | 0 | PASS | `/private/tmp/miko-manus-governance-v9/evidence/governance-v9-repair-20261205/R-023.stdout` + stderr | NONE |
 | R-025 | R-025 | AC-01–AC-07 | 2026-12-05T04:28:37+08:00 | 2026-12-05T04:28:37+08:00 | 0 | PASS | `/private/tmp/miko-manus-governance-v9/evidence/governance-v9-repair-20261205/R-025.stdout` + stderr | NONE |
+| R-024 | remote candidate readback and local/remote hash comparison | AC-05, AC-06 | 2026-12-05T04:29:42+08:00 | 2026-12-05T04:29:44+08:00 | 0 | PASS | `evidence/governance-v9-repair-20261205/R-024.stdout` + stderr | no force push; stop on mismatch |

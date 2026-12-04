@@ -1,0 +1,25 @@
+Test ID: R-024
+Test Name: remote candidate readback and local/remote hash comparison
+AC Mapping: AC-05, AC-06
+Purpose: prove candidate branch, remote HEAD, repaired file readback and SHA-256 equality
+Preconditions: candidate push Exit Code 0; no main target
+Environment: macOS; git; shasum; Asia/Taipei
+Command: git fetch origin manus/governance-acceptance-hardening-v0.1.1; git rev-parse origin/manus/governance-acceptance-hardening-v0.1.1; git ls-remote origin refs/heads/manus/governance-acceptance-hardening-v0.1.1; git show origin/manus/governance-acceptance-hardening-v0.1.1:governance/project-instructions/MIKO-Manus-Governance-Project-Instructions-v9-repaired-candidate-20261205.md | shasum -a 256
+Started At: 2026-12-05T04:29:42+0800
+Expected: remote HEAD equals pushed candidate; local and remote repaired file hash equal; target is not main
+Actual:
+COMMAND: git fetch origin manus/governance-acceptance-hardening-v0.1.1; git rev-parse; git ls-remote; git show origin/manus/governance-acceptance-hardening-v0.1.1:governance/project-instructions/MIKO-Manus-Governance-Project-Instructions-v9-repaired-candidate-20261205.md | shasum -a 256
+STARTED_AT: 2026-12-05T04:29:42+0800
+ENDED_AT: 2026-12-05T04:29:44+0800
+LOCAL_HEAD: e6234006d94012885724660318295421040d45c7
+REMOTE_HEAD: e6234006d94012885724660318295421040d45c7
+REMOTE_LS: e6234006d94012885724660318295421040d45c7	refs/heads/manus/governance-acceptance-hardening-v0.1.1
+LOCAL_SHA256: 7908f86581f15faf6e66e75578ab0e1701aea1fa34f2d2fe8b40d6b6e51d1738
+REMOTE_SHA256: 7908f86581f15faf6e66e75578ab0e1701aea1fa34f2d2fe8b40d6b6e51d1738
+MAIN_HEAD_OBSERVED: 07766bb498798ebfa61637beb500fa2e7f126174
+EXIT_CODE: 0
+RESULT: PASS
+Exit Code: 0
+Result: PASS
+Evidence Path: evidence/governance-v9-repair-20261205/remote-readback.txt
+Recovery: if mismatch, stop candidate delivery, preserve local evidence, fetch current branch and re-run after conflict resolution; no force push
