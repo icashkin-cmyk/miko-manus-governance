@@ -1,0 +1,14 @@
+{
+  "Test ID":"R-002",
+  "Test Name":"candidate status and promotion prohibition",
+  "Command":"python3 tests/v9_repair_validation.py --all",
+  "Started At":"2026-12-05T04:28:03+08:00",
+  "Ended At":"2026-12-05T04:28:03+08:00",
+  "Expected":"candidate remains CANDIDATE and forbidden promotions are absent",
+  "Actual":"predicate expected literal Project Settings label not present in inherited v9 header; actual state token is NOT_SAVED",
+  "Exit Code":1,
+  "stdout":"",
+  "stderr":"",
+  "Result":"FAIL",
+  "Recovery":"assert required NOT_SAVED token; no candidate document change"
+}

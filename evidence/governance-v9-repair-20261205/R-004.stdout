@@ -1,0 +1,19 @@
+{
+  "Test ID": "R-004",
+  "Test Name": "R-004",
+  "AC Mapping": "AC-01–AC-07",
+  "Purpose": "revision-record JSONL has complete required fields for every mapping row",
+  "Preconditions": "candidate source and evidence directory readable",
+  "Environment": "macOS; bash; Python 3; Asia/Taipei",
+  "Command": "python3 tests/v9_repair_validation.py --all",
+  "Started At": "2026-12-05T04:28:37+08:00",
+  "Ended At": "2026-12-05T04:28:37+08:00",
+  "Expected": "revision-record JSONL has complete required fields for every mapping row",
+  "Actual": "rows=574; missing_fields=0",
+  "Exit Code": 0,
+  "stdout": "",
+  "stderr": "",
+  "Evidence Path": "/private/tmp/miko-manus-governance-v9/evidence/governance-v9-repair-20261205/R-004.stdout",
+  "Result": "PASS",
+  "Recovery": "NONE"
+}

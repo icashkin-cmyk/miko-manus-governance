@@ -1,0 +1,2 @@
+COMMAND: diff -u governance/project-instructions/MIKO-Manus-Governance-Project-Instructions-v9.md governance/project-instructions/MIKO-Manus-Governance-Project-Instructions-v9-repaired-candidate-20261205.md
+EXIT_CODE: 1

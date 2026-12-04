@@ -1,0 +1,19 @@
+{
+  "Test ID": "R-007",
+  "Test Name": "R-007",
+  "AC Mapping": "AC-01–AC-07",
+  "Purpose": "normal positive case reads required files and returns PASS",
+  "Preconditions": "candidate source and evidence directory readable",
+  "Environment": "macOS; bash; Python 3; Asia/Taipei",
+  "Command": "python3 tests/v9_repair_validation.py --all",
+  "Started At": "2026-12-05T04:28:37+08:00",
+  "Ended At": "2026-12-05T04:28:37+08:00",
+  "Expected": "normal positive case reads required files and returns PASS",
+  "Actual": "document readable and required sections present",
+  "Exit Code": 0,
+  "stdout": "",
+  "stderr": "",
+  "Evidence Path": "/private/tmp/miko-manus-governance-v9/evidence/governance-v9-repair-20261205/R-007.stdout",
+  "Result": "PASS",
+  "Recovery": "NONE"
+}

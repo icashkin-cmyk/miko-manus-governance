@@ -1,0 +1,19 @@
+{
+  "Test ID": "R-012",
+  "Test Name": "R-012",
+  "AC Mapping": "AC-01–AC-07",
+  "Purpose": "source register preserves UNKNOWN dates and does not upgrade them",
+  "Preconditions": "candidate source and evidence directory readable",
+  "Environment": "macOS; bash; Python 3; Asia/Taipei",
+  "Command": "python3 tests/v9_repair_validation.py --all",
+  "Started At": "2026-12-05T04:28:37+08:00",
+  "Ended At": "2026-12-05T04:28:37+08:00",
+  "Expected": "source register preserves UNKNOWN dates and does not upgrade them",
+  "Actual": "unknown publication/effective dates remain explicit UNKNOWN",
+  "Exit Code": 0,
+  "stdout": "",
+  "stderr": "",
+  "Evidence Path": "/private/tmp/miko-manus-governance-v9/evidence/governance-v9-repair-20261205/R-012.stdout",
+  "Result": "PASS",
+  "Recovery": "NONE"
+}

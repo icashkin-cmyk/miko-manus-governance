@@ -1,0 +1,19 @@
+{
+  "Test ID": "R-023",
+  "Test Name": "R-023",
+  "AC Mapping": "AC-01–AC-07",
+  "Purpose": "macOS-compatible find command executes; GNU -printf is not used",
+  "Preconditions": "candidate source and evidence directory readable",
+  "Environment": "macOS; bash; Python 3; Asia/Taipei",
+  "Command": "python3 tests/v9_repair_validation.py --all",
+  "Started At": "2026-12-05T04:28:37+08:00",
+  "Ended At": "2026-12-05T04:28:37+08:00",
+  "Expected": "macOS-compatible find command executes; GNU -printf is not used",
+  "Actual": "find_exit=0; output_lines=5",
+  "Exit Code": 0,
+  "stdout": "evidence/governance-v9-repair-20261205/R-001.stdout\nevidence/governance-v9-repair-20261205/R-013.stdout\nevidence/governance-v9-repair-20261205/R-025.stdout\nevidence/governance-v9-repair-20261205/pre-freeze-manifest.sha256\nevidence/governance-v9-repair-20261205/R-021.stderr\n",
+  "stderr": "",
+  "Evidence Path": "/private/tmp/miko-manus-governance-v9/evidence/governance-v9-repair-20261205/R-023.stdout",
+  "Result": "PASS",
+  "Recovery": "NONE"
+}

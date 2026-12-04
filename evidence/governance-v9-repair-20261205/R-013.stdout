@@ -1,0 +1,19 @@
+{
+  "Test ID": "R-013",
+  "Test Name": "R-013",
+  "AC Mapping": "AC-01–AC-07",
+  "Purpose": "the six-vs-ten contradiction is repaired without deleting states",
+  "Preconditions": "candidate source and evidence directory readable",
+  "Environment": "macOS; bash; Python 3; Asia/Taipei",
+  "Command": "python3 tests/v9_repair_validation.py --all",
+  "Started At": "2026-12-05T04:28:37+08:00",
+  "Ended At": "2026-12-05T04:28:37+08:00",
+  "Expected": "the six-vs-ten contradiction is repaired without deleting states",
+  "Actual": "heading says ten and all state semantics retained",
+  "Exit Code": 0,
+  "stdout": "",
+  "stderr": "",
+  "Evidence Path": "/private/tmp/miko-manus-governance-v9/evidence/governance-v9-repair-20261205/R-013.stdout",
+  "Result": "PASS",
+  "Recovery": "NONE"
+}
