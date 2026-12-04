@@ -1,0 +1,5 @@
+COMMAND: git push origin HEAD:manus/governance-acceptance-hardening-v0.1.1
+PUSH_COMMIT: d23b09b1dce4ee4d889ad5e285369ce9594bd534
+EXIT_CODE: 0
+STDOUT_PATH: evidence/governance-v9-repair-20261205/remote-push-2.stdout
+STDERR_PATH: evidence/governance-v9-repair-20261205/remote-push-2.stderr
