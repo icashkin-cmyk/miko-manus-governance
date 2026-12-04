@@ -1,0 +1,7 @@
+v8-to-v9-complete-mapping.jsonl: PASS :: rows=529
+r2-to-r3-complete-mapping.jsonl: PASS :: rows=586
+original-demand-to-v8-v9-r2-r3.jsonl: PASS :: rows=12
+portable-bundle: PASS :: cases=24
+document: PASS :: states and flow lock
+v8-archive: PASS :: hash equal
+SUMMARY {"tests": 6, "pass": 6, "fail": 0}
