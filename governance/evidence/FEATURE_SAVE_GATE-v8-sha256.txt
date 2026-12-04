@@ -1,0 +1,4 @@
+787d5e1262c27c0fc5fc202fdab8d01d526eabc340d777b2e401ac72851b5b41  governance/project-instructions/MIKO-Manus-Governance-Project-Instructions-v8.md
+290f54008cacfbf906808d5c77f79c05aa6b933bc2f62724b229181d2565b834  governance/proposals/FEATURE_SAVE_GATE-v8.md
+2676068d7c91f41360c6e06860ebdb759219ee7e47cf531abd669f104c3041cc  skills/manus-core/SKILL.md
+837f8b0feb65d27c212214f2df1f821b099ae81999a4245f225b31b678e213f4  governance/evidence/FEATURE_SAVE_GATE-v8-execution-record-2026-12-04.md
