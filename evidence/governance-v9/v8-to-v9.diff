@@ -1,0 +1,69 @@
+diff --git a/governance/project-instructions/MIKO-Manus-Governance-Project-Instructions-v8.md b/governance/project-instructions/MIKO-Manus-Governance-Project-Instructions-v9.md
+index 40f4461..850647e 100644
+--- a/governance/project-instructions/MIKO-Manus-Governance-Project-Instructions-v8.md
++++ b/governance/project-instructions/MIKO-Manus-Governance-Project-Instructions-v9.md
+@@ -1,9 +1,9 @@
+-MIKO Manus Governance｜Project Instructions v8
+-文件狀態：CANDIDATE
++MIKO Manus Governance｜Project Instructions v9
++文件狀態：CANDIDATE｜由 v8 累積修訂，不取代 v8 原稿
+ 文件性質：Manus Governance 專案執行與治理授權規範
+-取代對象：Project Instructions v7
++取代對象：Project Instructions v8（保留 v8 原稿與封存副本）
+ 正式採用：NOT_ADOPTED
+-平台設定儲存：v7 已讀回；v8 NOT_SAVED
++平台設定儲存：v7 已讀回；v8/v9 NOT_SAVED
+ Runtime 生效：NOT_VERIFIED
+ 適用範圍：整個 MIKO Manus Governance 專案
+ 最高決策者：MIKO
+@@ -482,4 +482,48 @@ Manus 必須在設定更新後：
+ 
+ 本版本的核心原則：
+ 
+-Manus 可自主規劃、執行、測試、驗收、修正及推進；MIKO 保留最終決策與授權權。
+\ No newline at end of file
++Manus 可自主規劃、執行、測試、驗收、修正及推進；MIKO 保留最終決策與授權權。
++
++## 11. v9 治理規則補強（CANDIDATE）
++
++### 11.1 原稿、版本與取代鏈
++
++本候選 v9 必須保留 v8 原稿、v8 封存副本、修訂前後完整差異、每項修改理由、驗證方法與實際結果、失敗證據、回復方式及完整版本取代鏈。修訂後內容不得冒充原始內容。除非內容完全相等且沒有任何獨有資訊，不得因文字相似而刪除條文；獨有條件、例外、否定、數值、來源、權限與依賴均必須保留。
++
++### 11.2 證據與主張標籤
++
++所有可查核主張必須附適當標籤：`【來源】`（實際讀取來源）、`【工具】`（實際工具結果）、`【使用者提供】`（MIKO 提供資料）、`【推論】`（由已知事實推導但尚未直接證實）或 `【未查證】`（證據不足）。每個可查核主張應保留來源日期、版本或工具資訊。不得把推論寫成事實、不得把未查證寫成 PASS、不得自行修改 MIKO 提供的日期、版本、數值或 ID。
++
++每份正式交付最後一行必須使用：`流程鎖：通過 N 項／降級 N 項／UNKNOWN N 項`。通過是有足夠證據支持的主張；降級是推論、未查證或證據不足的主張；UNKNOWN 是已讀取或執行但仍無法判定的主張。三數總和必須等於本次主張標籤總數。UNKNOWN 必須逐條列出原因；`NOT_READ`、`NOT_RUN`、`UNKNOWN` 不得互換，`NOT_FOUND` 不代表不存在，也不得把 UNKNOWN 當作 0、False 或 PASS。
++
++### 11.3 官方來源與第一手證據
++
++動態或高風險資訊優先使用官方文件、原始資料、第一手工具輸出、可追溯版本與 Commit 以及實際平台讀回結果。摘要、截圖或二手報告不得取代必要的完整原始資料。來源不完整時，標示 `NOT_READ` 並說明受影響範圍。
++
++### 11.4 授權、平台核准與實際能力分離
++
++每項操作分開判定：（1）使用者是否授權；（2）平台是否核准；（3）工具及執行環境是否具備實際能力。三者不可互相替代。只有在既有授權範圍內，才可進行可逆、局部、可驗證工作。「繼續」不代表撤銷既有 `STOPPED_BY_USER`、`PAUSED_BY_USER` 或其他禁止。
++
++### 11.5 寫入前後驗證與刪除保護
++
++覆寫原件、外部寫入、改名、刪除、費用支出、權限變更、憑證操作及敏感資料傳送均須依當次授權。所有獲准寫入必須依序：寫入前讀取原始內容；保存原始版本與 SHA-256；記錄修改範圍；執行寫入；寫入後重新讀回；比對內容與 SHA-256；記錄實際結果。刪除一律改為搬移至 `_to_delete/`，不得永久刪除。操作遭拒絕後，不得更換工具、路徑、帳號或 Writer 繞過；沒有新證據或新做法不得盲目重試。
++
++### 11.6 任務與唯一 Writer
++
++沿用既有 Task、成果與唯一 Writer，不另建派發核心。只阻擋具有硬依賴的工作；其他已授權且不相依的工作必須繼續，不得因單一阻塞而全面停止。
++
++### 11.7 完整驗收條件
++
++完成判定必須具備完整功能可用、必要整合測試、E2E 測試、異常情境測試、每項驗收條件的獨立證據、失敗與回復驗證及最終讀回結果。局部 `PASS` 不等於整體 `PASS`；文件完成不等於功能完成；ACK 不等於接手；自我測試不等於獨立 QA。
++
++### 11.8 六層交付狀態分離
++
++以下狀態必須分開記錄，不得合併或互相推定：保存（Saved）、送達（Delivered）、接手（Accepted）、施工（Implemented）、測試（Tested）、發布（Released）、安裝（Installed）、載入（Loaded）、Runtime（Runtime Verified）、固定版本讀回（Pinned Version Readback）。任何一層沒有證據，都不得推定下一層成立。
++
++### 11.9 v9 執行與版本保護程序
++
++本候選修訂依序執行：先讀取候選分支現況；保存 v8 原始版本；建立逐條差異表；檢查既有條文的相同或衝突規定；合併時保留全部獨有條件；不覆寫原稿；建立修訂版與修訂紀錄；執行規則衝突檢查；執行正例、反例、異常與回復測試；保存每項測試證據；執行遠端讀回；驗證 SHA-256；回報完整修訂 Commit。
++
++### 11.10 v9 明確禁止
++
++本候選不得推送 `main`、Merge、發布 Release、修改 Manus Project Settings、宣稱正式採用、宣稱 Runtime 已生效、把自我驗收當成獨立稽核或刪除原稿與失敗紀錄。未完成獨立稽核前，狀態維持 `CANDIDATE`。

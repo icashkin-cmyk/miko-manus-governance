@@ -1,0 +1,4 @@
+rollback_source_sha256=787d5e1262c27c0fc5fc202fdab8d01d526eabc340d777b2e401ac72851b5b41
+rollback_copy_sha256=787d5e1262c27c0fc5fc202fdab8d01d526eabc340d777b2e401ac72851b5b41
+rollback_equal=True
+rollback_status=PASS

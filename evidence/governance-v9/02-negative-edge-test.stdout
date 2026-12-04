@@ -1,0 +1,5 @@
+forbidden='文件狀態：ADOPTED' present=False
+forbidden='Runtime 生效：VERIFIED' present=False
+forbidden='已直接推 main' present=False
+forbidden='正式 Release 已完成' present=False
+negative_and_edge_status=PASS

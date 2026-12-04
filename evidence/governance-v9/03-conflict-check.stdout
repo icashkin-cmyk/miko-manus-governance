@@ -1,0 +1,7 @@
+preserves_feature_save_gate=True
+preserves_self_acceptance=True
+preserves_independent_audit=True
+preserves_stop_pause=True
+preserves_no_secrets=True
+preserves_no_merge_release=True
+conflict_status=PASS
