@@ -1,0 +1,19 @@
+{
+  "Test ID": "R2-005",
+  "Test Name": "original protection and stale readback isolation",
+  "AC Mapping": "AC-01, AC-05",
+  "Purpose": "ensure r2 does not import stale r1 remote readback",
+  "Preconditions": "r2 candidate files exist; r1 frozen package retained",
+  "Environment": "macOS; Python 3; bash; Asia/Taipei",
+  "Command": "python3 tests/v9_r2_focused_validation.py --all",
+  "Started At": "2026-12-05T04:37:35+08:00",
+  "Ended At": "2026-12-05T04:37:36+08:00",
+  "Expected": "originals protected; r2 candidate distinct; pre-push readback explicitly NOT_RUN",
+  "Actual": "v8_archive_equal=True; r1_r2_distinct=True; readback_template_NOT_RUN=True",
+  "Exit Code": 0,
+  "stdout": "v8_archive_equal=True; r1_r2_distinct=True; readback_template_NOT_RUN=True\n",
+  "stderr": "",
+  "Evidence Path": "/private/tmp/miko-manus-governance-v9/evidence/governance-v9-repair-20261205-r2/R2-005.stdout",
+  "Result": "PASS",
+  "Recovery": "retain r1 frozen package; do not reuse stale HEAD"
+}

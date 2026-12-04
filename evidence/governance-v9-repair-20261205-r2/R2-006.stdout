@@ -1,0 +1,19 @@
+{
+  "Test ID": "R2-006",
+  "Test Name": "failure and recovery preservation",
+  "AC Mapping": "AC-04, AC-07",
+  "Purpose": "retain prior independent FAIL and failure chain",
+  "Preconditions": "r2 candidate files exist; r1 frozen package retained",
+  "Environment": "macOS; Python 3; bash; Asia/Taipei",
+  "Command": "python3 tests/v9_r2_focused_validation.py --all",
+  "Started At": "2026-12-05T04:37:35+08:00",
+  "Ended At": "2026-12-05T04:37:36+08:00",
+  "Expected": "all prior failure and recovery evidence remains readable",
+  "Actual": "prior_audit_retained=True; prior_failure_retained=True; recovery_recorded=True",
+  "Exit Code": 0,
+  "stdout": "prior_audit_retained=True; prior_failure_retained=True; recovery_recorded=True\n",
+  "stderr": "",
+  "Evidence Path": "/private/tmp/miko-manus-governance-v9/evidence/governance-v9-repair-20261205-r2/R2-006.stdout",
+  "Result": "PASS",
+  "Recovery": "never delete prior audit; create new GAP and candidate"
+}

@@ -1,0 +1,19 @@
+{
+  "Test ID": "R2-003",
+  "Test Name": "ten delivery states and flow lock",
+  "AC Mapping": "AC-02",
+  "Purpose": "verify ten distinct states and exact final flow lock",
+  "Preconditions": "r2 candidate files exist; r1 frozen package retained",
+  "Environment": "macOS; Python 3; bash; Asia/Taipei",
+  "Command": "python3 tests/v9_r2_focused_validation.py --all",
+  "Started At": "2026-12-05T04:37:35+08:00",
+  "Ended At": "2026-12-05T04:37:36+08:00",
+  "Expected": "10 states; no six-layer contradiction; final line exact",
+  "Actual": "states=10/10 claim_rows=15 last=流程鎖：通過 9 項／降級 3 項／UNKNOWN 3 項",
+  "Exit Code": 0,
+  "stdout": "R2 status verification PASS\n",
+  "stderr": "",
+  "Evidence Path": "/private/tmp/miko-manus-governance-v9/evidence/governance-v9-repair-20261205-r2/R2-003.stdout",
+  "Result": "PASS",
+  "Recovery": "preserve prior document; fix only r2 if invariant fails"
+}

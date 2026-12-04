@@ -1,0 +1,19 @@
+{
+  "Test ID": "R2-004",
+  "Test Name": "Writer identity and branch scope",
+  "AC Mapping": "AC-02, AC-06",
+  "Purpose": "prevent local branch and remote target conflation",
+  "Preconditions": "r2 candidate files exist; r1 frozen package retained",
+  "Environment": "macOS; Python 3; bash; Asia/Taipei",
+  "Command": "python3 tests/v9_r2_focused_validation.py --all",
+  "Started At": "2026-12-05T04:37:35+08:00",
+  "Ended At": "2026-12-05T04:37:36+08:00",
+  "Expected": "both branch identities directly recorded",
+  "Actual": "local_branch_and_remote_target_separated=True",
+  "Exit Code": 0,
+  "stdout": "local_branch_and_remote_target_separated=True\n",
+  "stderr": "",
+  "Evidence Path": "/private/tmp/miko-manus-governance-v9/evidence/governance-v9-repair-20261205-r2/R2-004.stdout",
+  "Result": "PASS",
+  "Recovery": "stop write and correct scope table; do not rename or force push"
+}
