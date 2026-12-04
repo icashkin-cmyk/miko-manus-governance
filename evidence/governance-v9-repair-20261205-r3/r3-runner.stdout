@@ -1,0 +1,7 @@
+v8-to-v9-complete-mapping.jsonl: PASS :: rows=529 unique_change=True
+r2-to-r3-complete-mapping.jsonl: PASS :: rows=586 unique_change=True
+original-demand-chain: PASS :: 12 complete demand rows
+r3-independent-case-runs: PASS :: cases=24
+document: PASS :: ten states and final flow lock
+v8-archive: PASS :: hash equal
+SUMMARY {"tests": 6, "pass": 6, "fail": 0}
