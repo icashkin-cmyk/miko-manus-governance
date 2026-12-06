@@ -18,7 +18,7 @@
   "project_settings": "NOT_SAVED",
   "runtime": "NOT_VERIFIED",
   "independent_audit": "NOT_RUN",
-  "push": "NOT_RUN",
+  "push": "DELIVERED",
   "merge": "NOT_RUN",
   "release": "NOT_RUN",
   "files": [
@@ -47,5 +47,8 @@
       "sha256": "b742950e35e0575bc909b957307e4ca0f90b69c250213f1edacf9d77423b2bf9",
       "bytes": 146
     }
-  ]
+  ],
+  "push_commit": "5141f66eddb9cb0656eea02518c17b34d9e20154",
+  "remote_head_readback": "5141f66eddb9cb0656eea02518c17b34d9e20154",
+  "remote_file_hash_readback": "PASS"
 }

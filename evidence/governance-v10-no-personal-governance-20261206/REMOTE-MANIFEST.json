@@ -8,7 +8,7 @@
   "formal_adoption": "NOT_ADOPTED",
   "project_settings": "NOT_SAVED",
   "runtime": "NOT_VERIFIED",
-  "push": "PENDING",
+  "push": "DELIVERED",
   "merge": "NOT_RUN",
   "release": "NOT_RUN",
   "independent_audit": "NOT_RUN",
@@ -35,5 +35,8 @@
       "sha256": "582d92619169fbd08e7de4652daad1eed3676f155334c19e91eef76eca629f07",
       "bytes": 34594
     }
-  ]
+  ],
+  "push_commit": "5141f66eddb9cb0656eea02518c17b34d9e20154",
+  "remote_head_readback": "5141f66eddb9cb0656eea02518c17b34d9e20154",
+  "remote_file_hash_readback": "PASS"
 }

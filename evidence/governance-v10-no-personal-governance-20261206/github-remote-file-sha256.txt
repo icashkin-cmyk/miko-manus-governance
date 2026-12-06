@@ -1,0 +1,3 @@
+5b9d36463ebf205c9946c0f2fd0d2a623d588ae171c8a5d8fe9c2f939154ea1b  /Users/a2/Documents/Manus/2026-11-22/d4JBb2/outputs/MIKO-Manus-Governance-v10-no-personal-governance-20261206/evidence/v10-remote.md
+96f62bb3d56b106d9c8fc116a841ae9be1101c3e9e0be2e8c6112564b6f195e3  /Users/a2/Documents/Manus/2026-11-22/d4JBb2/outputs/MIKO-Manus-Governance-v10-no-personal-governance-20261206/evidence/K01-remote.md
+189c6deef6c9903de2a27bf5a7e8b4bec35d895d076751f22a2c73111ef7d3c1  /Users/a2/Documents/Manus/2026-11-22/d4JBb2/outputs/MIKO-Manus-Governance-v10-no-personal-governance-20261206/evidence/K52-remote.md
