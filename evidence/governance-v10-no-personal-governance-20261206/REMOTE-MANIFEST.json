@@ -1,0 +1,39 @@
+{
+  "package": "v10 no-personal-governance candidate",
+  "status": "PROPOSED",
+  "source_head": "28b7811b30be10831bac8a290f9ed7c7835bb60d",
+  "source_version": "1.2.72",
+  "core": "manus-core v1.74",
+  "skill_inventory": "29 total / 26 active / 3 retired",
+  "formal_adoption": "NOT_ADOPTED",
+  "project_settings": "NOT_SAVED",
+  "runtime": "NOT_VERIFIED",
+  "push": "PENDING",
+  "merge": "NOT_RUN",
+  "release": "NOT_RUN",
+  "independent_audit": "NOT_RUN",
+  "existing_root_K01": "PRESERVED",
+  "existing_remote_K52": "NOT_FOUND_IN_PREEXISTING_TREE",
+  "files": [
+    {
+      "path": "governance/project-instructions/MIKO-Manus-Governance-Project-Instructions-v10-no-personal-governance-candidate-20261206.md",
+      "sha256": "5b9d36463ebf205c9946c0f2fd0d2a623d588ae171c8a5d8fe9c2f939154ea1b",
+      "bytes": 35135
+    },
+    {
+      "path": "knowledge-cards/v10-candidate/K01.md",
+      "sha256": "96f62bb3d56b106d9c8fc116a841ae9be1101c3e9e0be2e8c6112564b6f195e3",
+      "bytes": 2192
+    },
+    {
+      "path": "knowledge-cards/v10-candidate/K52.md",
+      "sha256": "189c6deef6c9903de2a27bf5a7e8b4bec35d895d076751f22a2c73111ef7d3c1",
+      "bytes": 2071
+    },
+    {
+      "path": "archive/project-instructions-v9-r6-original/MIKO-Manus-Governance-Project-Instructions-v9-repaired-candidate-20261205-r6.md",
+      "sha256": "582d92619169fbd08e7de4652daad1eed3676f155334c19e91eef76eca629f07",
+      "bytes": 34594
+    }
+  ]
+}

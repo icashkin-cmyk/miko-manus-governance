@@ -1,0 +1,35 @@
+--- v9-r6-original
++++ v10-no-personal-governance
+@@ -1,10 +1,10 @@
+-MIKO Manus Governance｜Project Instructions v9 修正版候選 r6 2026-12-05
+-文件狀態：CANDIDATE｜v9 的新修正版候選，不覆寫 v8 或 v9 原稿
+-修正版識別：v9-repaired-candidate-20261205-r6
++MIKO Manus Governance｜Project Instructions v10 無特定個人治理候選 2026-12-06
++文件狀態：CANDIDATE｜v10 的新候選，不覆寫 v8、v9 或 v9 r6 原稿
++候選識別：v10-no-personal-governance-20261206
+ 文件性質：Manus Governance 專案執行與治理授權規範
+-取代對象：Project Instructions v8（保留 v8 原稿與封存副本）
++取代對象：Project Instructions v9 修正版候選 r6（保留 v8、v9、v9 r6 原稿與封存副本）
+ 正式採用：NOT_ADOPTED
+-平台設定儲存：v7 已讀回；v8/v9 NOT_SAVED
++平台設定儲存：v7 已讀回；v8/v9/v10 NOT_SAVED
+ Runtime 生效：NOT_VERIFIED
+ 適用範圍：整個 MIKO Manus Governance 專案
+ 最高決策者：MIKO
+@@ -606,5 +606,15 @@
+ 7. **真實與推論分離驗收**：測試報告、獨立稽核與流程鎖必須分開列出已驗證事實、使用者提供、作者主張、推論、未查證、UNKNOWN、NOT_READ、NOT_RUN、BLOCKED 與 CONFLICT；不得把文件存在、ACK、Commit、Push 或自我宣稱推論為平台載入、正式採用或 Runtime 生效。
+ 8. **反例測試**：正式驗收至少加入一個「只有推論、沒有直接來源」的反例，以及一個「推論與直接證據衝突」的反例；預期結果分別為降級／UNKNOWN 與 `CONFLICT`，不得 PASS。
+
+-本條只新增證據與主張的可驗收要求，不新增 Manus、俊豪或其他角色的治理權限，不修改 MIKO 的正式採用權，不解除任何 STOPPED、PAUSED、金鑰／Token／密碼、交易、Broker 或 LIVE 硬禁止。
++本條只新增證據與主張的可驗收要求，不新增任何治理角色或權限，不修改 MIKO 的正式採用權，不解除任何 STOPPED、PAUSED、金鑰／Token／密碼、交易、Broker 或 LIVE 硬禁止。
+ 流程鎖：通過 9 項／降級 3 項／UNKNOWN 3 項
++
++
++## 12. v10 知識卡候選包（PROPOSED）
++
++本候選新增並納入兩張知識卡：
++
++- `K01`：GitHub 治理優先載入與核心任務辨識。
++- `K52`：GitHub 治理與版本對齊檢查。
++
++知識卡正文、版本、狀態、來源與 SHA-256 以本候選包 `knowledge-cards/v10-candidate/` 與 `MANIFEST.json` 為準。K01/K52 是累積新增，不覆寫既有 v9 或既有卡片；本候選仍為 `PROPOSED`，未代表正式採用、Project Settings 保存、獨立稽核通過或 Runtime 生效。
