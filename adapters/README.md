@@ -4,8 +4,8 @@
 - 現有承接：`adapters/`
 - 狀態：`PROPOSED`／`NOT_ADOPTED`
 - 連線與 Runtime：`NOT_RUN`
-- 對應 MIKO 正本：`正本 v1.2.72`
-- 平台對齊提示：目前是 VERSION 的 1.2.72；讀取成功時寫「正本 v1.2.72」；讀取失敗時標 `NOT_READ`。
+- 對應 MIKO 正本：`正本 v1.2.73`
+- 平台對齊提示：目前是 VERSION 的 1.2.73；讀取成功時寫「正本 v1.2.73」；讀取失敗時標 `NOT_READ`。
 
 ## 責任
 

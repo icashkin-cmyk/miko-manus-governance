@@ -5,7 +5,7 @@
 - 專案名稱：MIKO Manus Governance
 - stable_id：`miko-manus-governance`
 - 專案版本：`0.1.0-manus-candidate`
-- MIKO 正本基線：`v1.2.72｜`，來源 commit：`9922b76615eddadfd5ff37576c1cb7b35b7d7621`
+- MIKO 正本基線：`v1.2.73｜`，來源 commit：`9922b76615eddadfd5ff37576c1cb7b35b7d7621`
 - 目前狀態：`CANDIDATE`
 - Runtime 載入、熱插拔：`UNKNOWN`；`miko-governance-layer-acceptance v0.1.0` 已在本地正式採用；本文件不宣稱 Runtime 已生效
 - 建立時間：2026-11-16（Asia/Taipei）
@@ -103,6 +103,8 @@
 | T64 | 來源正本回歸測試識別碼；本 repo 尚未以此索引宣稱各題已執行 |
 | T65 | 來源正本回歸測試識別碼；本 repo 尚未以此索引宣稱各題已執行 |
 | T66 | 來源正本回歸測試識別碼；本 repo 尚未以此索引宣稱各題已執行 |
+| T67 | 載入透明紀錄契約：Inventory 不得推論 Loaded／Applied；本 repo 尚未以此索引宣稱已執行 |
+| T68 | 載入透明紀錄契約的 NOT_APPLICABLE／NOT_READ／UNKNOWN／BLOCKED／NOT_RUN 與依賴阻塞；本 repo 尚未以此索引宣稱已執行 |
 | T15B | 來源正本回歸測試識別碼；本 repo 尚未以此索引宣稱各題已執行 |
 | T15C | 來源正本回歸測試識別碼；本 repo 尚未以此索引宣稱各題已執行 |
 | T15D | 來源正本回歸測試識別碼；本 repo 尚未以此索引宣稱各題已執行 |
