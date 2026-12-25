@@ -24,8 +24,8 @@ jobs:
       - uses: actions/checkout@v4
       - name: Prepare static site
         run: |
-          mkdir -p _site
-          cp -R dghp-travel-stay-commerce/. _site/
+          mkdir -p _site/dghp-travel-stay-commerce
+          cp -R dghp-travel-stay-commerce/. _site/dghp-travel-stay-commerce/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
